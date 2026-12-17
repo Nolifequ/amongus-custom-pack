@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "packName": "Among Us Custom Pack",
+  "bundles": [
+    {
+      "id": "mis_swiateczny",
+      "file": "bundles/Custom.MisSwiateczny.ccb",
+      "sha256": "65b531a1a7c74c0d82140709e5013aedc0eac43d85851c876f5ff0765b597c20"
+    }
+  ],
+  "pets": [
+    {
+      "id": "mini_oskar",
+      "name": "Mini oskar",
+      "group": "Moje pety",
+      "sheet": "pets/mini_oskar/sheet.png",
+      "sha256": "0e2021776c8c6f9b27600770249662bd18f7cfc84c08d8da1b64c4ab04107cef",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "charPixelHeight": 207,
+      "bottomMarginPixels": 29,
+      "scale": 1.0,
+      "matchPlayerColor": false,
+      "idleFps": 6.0,
+      "walkFps": 11.0,
+      "petFps": 10.0,
+      "sadFps": 2.5,
+      "scaredFps": 14.0,
+      "animations": {
+        "idle": { "row": 0, "frames": 6 },
+        "walk": { "row": 1, "frames": 8 },
+        "pet": { "row": 2, "frames": 4 },
+        "sad": { "row": 3, "frames": 3 },
+        "scared": { "row": 4, "frames": 3 }
+      }
+    }
+  ]
+}
