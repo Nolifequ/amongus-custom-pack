@@ -3,9 +3,9 @@
   "packName": "Among Us Custom Pack",
   "bundles": [
     {
-      "id": "mis_swiateczny",
-      "file": "bundles/Custom.MisSwiateczny.ccb",
-      "sha256": "65b531a1a7c74c0d82140709e5013aedc0eac43d85851c876f5ff0765b597c20"
+      "id": "nolifequ",
+      "file": "bundles/Custom.Nolifequ.ccb",
+      "sha256": "8f449bb52faa2a372f7b701836f49d3ca9456141f43fee3fa144640a87e6f78a"
     }
   ],
   "pets": [

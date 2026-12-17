@@ -4,7 +4,7 @@ Zdalna paczka własnych skinów i zwierzaków (petów) dla wtyczki **CustomPackS
 
 ## Zawartość paczki
 
-- **Miś Świąteczny** (`bundles/Custom.MisSwiateczny.ccb`): pełny strój misia (czapka z pełnym przebraniem, osobna czapeczka ze śmigiełkiem i pyszczek jako wizjer).
+- **Miś Świąteczny** (`bundles/Custom.Nolifequ.ccb`, zakładka `Custom skins`): pełny strój misia (czapka z pełnym przebraniem, osobna czapeczka ze śmigiełkiem i pyszczek jako wizjer).
 - **Mini oskar** (`pets/mini_oskar/sheet.png`): animowany zwierzak podążający za Crewmate'em (postój, chodzenie, głaskanie, żałoba po śmierci Crewmate'a oraz strach).
 
 ## Jak działa automatyczna synchronizacja
