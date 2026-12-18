@@ -5,7 +5,7 @@
     {
       "id": "nolifequ",
       "file": "bundles/Custom.Nolifequ.ccb",
-      "sha256": "66872deb492a9a90527176749c860b31748cc73d44354f4fdc015cb510d7b445"
+      "sha256": "36015d8a7f062a571c95af90f82bf12b957625e3de8894f805b4f7f19beb9407"
     }
   ],
   "pets": [
@@ -27,11 +27,26 @@
       "sadFps": 2.5,
       "scaredFps": 14.0,
       "animations": {
-        "idle": { "row": 0, "frames": 6 },
-        "walk": { "row": 1, "frames": 8 },
-        "pet": { "row": 2, "frames": 4 },
-        "sad": { "row": 3, "frames": 3 },
-        "scared": { "row": 4, "frames": 3 }
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 8
+        },
+        "pet": {
+          "row": 2,
+          "frames": 4
+        },
+        "sad": {
+          "row": 3,
+          "frames": 3
+        },
+        "scared": {
+          "row": 4,
+          "frames": 3
+        }
       }
     },
     {
@@ -52,11 +67,26 @@
       "sadFps": 2.5,
       "scaredFps": 14.0,
       "animations": {
-        "idle": { "row": 0, "frames": 6 },
-        "walk": { "row": 1, "frames": 8 },
-        "pet": { "row": 2, "frames": 4 },
-        "sad": { "row": 3, "frames": 3 },
-        "scared": { "row": 4, "frames": 3 }
+        "idle": {
+          "row": 0,
+          "frames": 6
+        },
+        "walk": {
+          "row": 1,
+          "frames": 8
+        },
+        "pet": {
+          "row": 2,
+          "frames": 4
+        },
+        "sad": {
+          "row": 3,
+          "frames": 3
+        },
+        "scared": {
+          "row": 4,
+          "frames": 3
+        }
       }
     }
   ]
