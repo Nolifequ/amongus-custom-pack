@@ -33,6 +33,31 @@
         "sad": { "row": 3, "frames": 3 },
         "scared": { "row": 4, "frames": 3 }
       }
+    },
+    {
+      "id": "chmurka_friza",
+      "name": "chmurka friza",
+      "group": "Moje pety",
+      "sheet": "pets/chmurka_friza/sheet.png",
+      "sha256": "df2aa03b6316c69800f6c5f42d0961cfe5d2c2dc17a7eb5623525859bdac78d6",
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "charPixelHeight": 175,
+      "bottomMarginPixels": 29,
+      "scale": 0.85,
+      "matchPlayerColor": false,
+      "idleFps": 5.5,
+      "walkFps": 10.5,
+      "petFps": 8.5,
+      "sadFps": 2.5,
+      "scaredFps": 14.0,
+      "animations": {
+        "idle": { "row": 0, "frames": 6 },
+        "walk": { "row": 1, "frames": 8 },
+        "pet": { "row": 2, "frames": 4 },
+        "sad": { "row": 3, "frames": 3 },
+        "scared": { "row": 4, "frames": 3 }
+      }
     }
   ]
 }
