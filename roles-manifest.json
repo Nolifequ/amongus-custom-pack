@@ -1,11 +1,12 @@
 {
-    "version":  "1.2.0",
+    "version":  "1.3.0",
     "modName":  "NolifequRoles",
     "file":  "roles/NolifequRoles.dll",
-    "sha256":  "126c45a8ba4d1e83a09a17ee9fa397274687e6adcd8a0bea54c26542009a6a8a",
-    "size":  349184,
+    "sha256":  "ecc79dea03a73863dfe61c9121c1c32a3084079f49960ede7cd1886666904f63",
+    "size":  528384,
     "roles":  [
                   "Archiwista",
-                  "Manipulator"
+                  "Manipulator",
+                  "Mentor"
               ]
 }
