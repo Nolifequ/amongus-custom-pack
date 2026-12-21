@@ -1,7 +1,7 @@
 {
     "catalogVersion":  1,
     "packName":  "Nolifequ Among Us Pack",
-    "managerVersion":  "1.2.0",
+    "managerVersion":  "1.3.0",
     "managerDownloadUrl":  "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
     "autoUpdater":  {
                         "remotePath":  "pack/NolifequRolesUpdater.dll",
@@ -18,6 +18,29 @@
                       "description":  "Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
                       "recommended":  false,
+                      "previewImage":  "previews/nowe-role.png",
+                      "previewImages":  [
+                                            {
+                                                "title":  "Przegląd",
+                                                "remotePath":  "previews/nowe-role.png"
+                                            },
+                                            {
+                                                "title":  "Archiwista",
+                                                "remotePath":  "previews/role-archiwista.png"
+                                            },
+                                            {
+                                                "title":  "Manipulator",
+                                                "remotePath":  "previews/role-manipulator.png"
+                                            },
+                                            {
+                                                "title":  "Mentor",
+                                                "remotePath":  "previews/role-mentor.png"
+                                            },
+                                            {
+                                                "title":  "Snajper",
+                                                "remotePath":  "previews/role-snajper.png"
+                                            }
+                                        ],
                       "files":  [
                                     {
                                         "remotePath":  "pack/NolifequRolesUpdater.dll",
@@ -48,6 +71,17 @@
                       "description":  "Customowe skiny oraz pety",
                       "requiredForLobby":  false,
                       "recommended":  true,
+                      "previewImage":  "previews/skiny-i-pety.png",
+                      "previewImages":  [
+                                            {
+                                                "title":  "Przegląd",
+                                                "remotePath":  "previews/skiny-i-pety.png"
+                                            },
+                                            {
+                                                "title":  "Wszystkie skiny i pety",
+                                                "remotePath":  "previews/skiny-katalog.png"
+                                            }
+                                        ],
                       "files":  [
                                     {
                                         "remotePath":  "pack/CustomPackSync.dll",
@@ -71,6 +105,7 @@
                       "description":  "Pełne spolszczenie ról, opcji i komunikatów gry.",
                       "requiredForLobby":  false,
                       "recommended":  true,
+                      "previewImage":  "previews/polskie-tlumaczenie.png",
                       "files":  [
                                     {
                                         "remotePath":  "pack/LocalizeUs.dll",
@@ -112,6 +147,7 @@
                       "description":  "Poprawne wyświetlanie liter ą, ć, ę, ł, ń, ó, ś, ź, ż w grze.",
                       "requiredForLobby":  false,
                       "recommended":  true,
+                      "previewImage":  "previews/polskie-znaki.png",
                       "files":  [
                                     {
                                         "remotePath":  "pack/PolishFontFix.dll",
@@ -135,6 +171,7 @@
                       "description":  "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
                       "requiredForLobby":  false,
                       "recommended":  true,
+                      "previewImage":  "previews/rozbudowany-hud.png",
                       "files":  [
                                     {
                                         "remotePath":  "pack/ExpandedHud.dll",
