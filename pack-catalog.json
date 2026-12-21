@@ -17,7 +17,7 @@
                       "version":  "1.4.2",
                       "description":  "Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
-                      "recommended":  true,
+                      "recommended":  false,
                       "files":  [
                                     {
                                         "remotePath":  "pack/NolifequRolesUpdater.dll",
@@ -134,7 +134,7 @@
                       "version":  "1.1.1",
                       "description":  "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
                       "requiredForLobby":  false,
-                      "recommended":  false,
+                      "recommended":  true,
                       "files":  [
                                     {
                                         "remotePath":  "pack/ExpandedHud.dll",
