@@ -1,15 +1,15 @@
 {
     "catalogVersion":  1,
     "packName":  "Nolifequ Among Us Pack",
-    "managerVersion":  "1.0.0",
+    "managerVersion":  "1.1.0",
     "managerDownloadUrl":  "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
     "items":  [
                   {
                       "id":  "nolifequ-roles",
-                      "name":  "Nowe role (NolifequRoles)",
+                      "name":  "Nowe role",
                       "category":  "Wymagane do lobby",
                       "version":  "1.4.2",
-                      "description":  "Dodaje własne role: Archiwista (Crewmate), Manipulator, Mentor i Snajper (Impostorzy) wraz z automatyczną aktualizacją przy starcie gry.",
+                      "description":  "Archiwista, Manipulator, Mentor i Snajper z auto-aktualizacją.",
                       "requiredForLobby":  true,
                       "recommended":  true,
                       "files":  [
@@ -36,10 +36,10 @@
                   },
                   {
                       "id":  "custom-skins",
-                      "name":  "Skiny i pety (CustomPackSync)",
+                      "name":  "Skiny i pety",
                       "category":  "Kosmetyki",
                       "version":  "1.0.0",
-                      "description":  "Automatycznie pobiera i synchronizuje paczkę własnych skinów oraz pety (Chmurka Friza, Mini Oskar) przy uruchomieniu gry.",
+                      "description":  "Własne skiny oraz pety Chmurka Friza i Mini Oskar.",
                       "requiredForLobby":  false,
                       "recommended":  true,
                       "files":  [
@@ -59,10 +59,10 @@
                   },
                   {
                       "id":  "polish-translation",
-                      "name":  "Spolszczenie gry i Town of Us",
+                      "name":  "Polskie tłumaczenie",
                       "category":  "Język polski",
                       "version":  "1.1.0",
-                      "description":  "Polskie tłumaczenie ról, opcji i komunikatów Town of Us Mira oraz podstawowego Among Us (działa niezależnie od wybranego języka gry).",
+                      "description":  "Pełne spolszczenie ról, opcji i komunikatów gry.",
                       "requiredForLobby":  false,
                       "recommended":  true,
                       "files":  [
@@ -100,10 +100,10 @@
                   },
                   {
                       "id":  "polish-font-fix",
-                      "name":  "Poprawka polskich znaków (PolishFontFix)",
+                      "name":  "Polskie znaki",
                       "category":  "Język polski",
                       "version":  "1.1.0",
-                      "description":  "Naprawia wyświetlanie polskich liter (ą, ć, ę, ł, ń, ó, ś, ź, ż) w opisach ról, na przyciskach i w Notatniku Archiwisty.",
+                      "description":  "Poprawne wyświetlanie liter ą, ć, ę, ł, ń, ó, ś, ź, ż w grze.",
                       "requiredForLobby":  false,
                       "recommended":  true,
                       "files":  [
@@ -123,10 +123,10 @@
                   },
                   {
                       "id":  "expanded-hud",
-                      "name":  "Rozbudowany HUD ról (ExpandedHud)",
+                      "name":  "Rozbudowany HUD",
                       "category":  "Interfejs",
                       "version":  "1.1.1",
-                      "description":  "Czytelna ciemna karta roli i zadań z podpowiedziami umiejętności oraz skrótami klawiszowymi (przełączanie trybu klawiszem F7).",
+                      "description":  "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
                       "requiredForLobby":  false,
                       "recommended":  false,
                       "files":  [
