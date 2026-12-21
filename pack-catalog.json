@@ -1,23 +1,29 @@
 {
     "catalogVersion":  1,
     "packName":  "Nolifequ Among Us Pack",
-    "managerVersion":  "1.1.1",
+    "managerVersion":  "1.2.0",
     "managerDownloadUrl":  "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
+    "autoUpdater":  {
+                        "remotePath":  "pack/NolifequRolesUpdater.dll",
+                        "targetPath":  "BepInEx/patchers/NolifequRolesUpdater.dll",
+                        "sha256":  "0e7d4b6c5fd7036c76a949ad5d5b583b384ac7c99d6afe9f1c4d5c8fd26a8572",
+                        "size":  37888
+                    },
     "items":  [
                   {
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role",
                       "category":  "Wymagane do lobby",
                       "version":  "1.4.2",
-                      "description":  "Archiwista, Manipulator, Mentor i Snajper z auto-aktualizacją.",
+                      "description":  "Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
                       "recommended":  true,
                       "files":  [
                                     {
                                         "remotePath":  "pack/NolifequRolesUpdater.dll",
                                         "targetPath":  "BepInEx/patchers/NolifequRolesUpdater.dll",
-                                        "sha256":  "a6a5e420b8c9b929b7b59692eb11cabe499261b791c9ab50c9d7d2e1a2716174",
-                                        "size":  16384
+                                        "sha256":  "0e7d4b6c5fd7036c76a949ad5d5b583b384ac7c99d6afe9f1c4d5c8fd26a8572",
+                                        "size":  37888
                                     },
                                     {
                                         "remotePath":  "roles/NolifequRoles.dll",
