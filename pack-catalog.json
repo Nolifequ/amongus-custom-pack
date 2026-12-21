@@ -1,0 +1,148 @@
+{
+    "catalogVersion":  1,
+    "packName":  "Nolifequ Among Us Pack",
+    "managerVersion":  "1.0.0",
+    "managerDownloadUrl":  "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
+    "items":  [
+                  {
+                      "id":  "nolifequ-roles",
+                      "name":  "Nowe role (NolifequRoles)",
+                      "category":  "Wymagane do lobby",
+                      "version":  "1.4.2",
+                      "description":  "Dodaje własne role: Archiwista (Crewmate), Manipulator, Mentor i Snajper (Impostorzy) wraz z automatyczną aktualizacją przy starcie gry.",
+                      "requiredForLobby":  true,
+                      "recommended":  true,
+                      "files":  [
+                                    {
+                                        "remotePath":  "pack/NolifequRolesUpdater.dll",
+                                        "targetPath":  "BepInEx/patchers/NolifequRolesUpdater.dll",
+                                        "sha256":  "a6a5e420b8c9b929b7b59692eb11cabe499261b791c9ab50c9d7d2e1a2716174",
+                                        "size":  16384
+                                    },
+                                    {
+                                        "remotePath":  "roles/NolifequRoles.dll",
+                                        "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
+                                        "sha256":  "1dec5b1fa787d9f9c80b55155f64ebf5e05308ab17a1b7ab8e39e5c196f70b4f",
+                                        "size":  714240,
+                                        "dynamicManifest":  "roles-manifest.json"
+                                    }
+                                ],
+                      "cleanupFiles":  [
+                                           "BepInEx/plugins/NolifequRoles.dll.tmp"
+                                       ],
+                      "cleanupDirs":  [
+
+                                      ]
+                  },
+                  {
+                      "id":  "custom-skins",
+                      "name":  "Skiny i pety (CustomPackSync)",
+                      "category":  "Kosmetyki",
+                      "version":  "1.0.0",
+                      "description":  "Automatycznie pobiera i synchronizuje paczkę własnych skinów oraz pety (Chmurka Friza, Mini Oskar) przy uruchomieniu gry.",
+                      "requiredForLobby":  false,
+                      "recommended":  true,
+                      "files":  [
+                                    {
+                                        "remotePath":  "pack/CustomPackSync.dll",
+                                        "targetPath":  "BepInEx/plugins/CustomPackSync.dll",
+                                        "sha256":  "c07300fcbb961ed1a1475ae4a364837e44cd5d8848246579175168bb34476f4c",
+                                        "size":  70656
+                                    }
+                                ],
+                      "cleanupFiles":  [
+
+                                       ],
+                      "cleanupDirs":  [
+                                          "CustomPackCache"
+                                      ]
+                  },
+                  {
+                      "id":  "polish-translation",
+                      "name":  "Spolszczenie gry i Town of Us",
+                      "category":  "Język polski",
+                      "version":  "1.1.0",
+                      "description":  "Polskie tłumaczenie ról, opcji i komunikatów Town of Us Mira oraz podstawowego Among Us (działa niezależnie od wybranego języka gry).",
+                      "requiredForLobby":  false,
+                      "recommended":  true,
+                      "files":  [
+                                    {
+                                        "remotePath":  "pack/LocalizeUs.dll",
+                                        "targetPath":  "BepInEx/plugins/LocalizeUs.dll",
+                                        "sha256":  "f8ed7258a7a49512381d586fddecd9faab4fbcf425cf5cb1e6624456243e5e0d",
+                                        "size":  4560896
+                                    },
+                                    {
+                                        "remotePath":  "pack/translation/pl_PL.xml",
+                                        "targetPath":  "BepInEx/plugins/pl_PL.xml",
+                                        "sha256":  "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
+                                        "size":  367851
+                                    },
+                                    {
+                                        "remotePath":  "pack/translation/pl_PL.xml",
+                                        "targetPath":  "BepInEx/plugins/en_US.xml",
+                                        "sha256":  "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
+                                        "size":  367851
+                                    },
+                                    {
+                                        "remotePath":  "pack/translation/LU_pl_PL.xml",
+                                        "targetPath":  "BepInEx/CustomLocales/LocalizeUs/LU_pl_PL.xml",
+                                        "sha256":  "20d3b350914246227c5ba5ddbc7afe9676b0bd0fc27b7e094158b352c64a7e9c",
+                                        "size":  8356
+                                    }
+                                ],
+                      "cleanupFiles":  [
+
+                                       ],
+                      "cleanupDirs":  [
+
+                                      ]
+                  },
+                  {
+                      "id":  "polish-font-fix",
+                      "name":  "Poprawka polskich znaków (PolishFontFix)",
+                      "category":  "Język polski",
+                      "version":  "1.1.0",
+                      "description":  "Naprawia wyświetlanie polskich liter (ą, ć, ę, ł, ń, ó, ś, ź, ż) w opisach ról, na przyciskach i w Notatniku Archiwisty.",
+                      "requiredForLobby":  false,
+                      "recommended":  true,
+                      "files":  [
+                                    {
+                                        "remotePath":  "pack/PolishFontFix.dll",
+                                        "targetPath":  "BepInEx/plugins/PolishFontFix.dll",
+                                        "sha256":  "d811fbf2f2d3f59c9bf415521cf866df514ab8b70f168bb8788111e28b9abb53",
+                                        "size":  1452544
+                                    }
+                                ],
+                      "cleanupFiles":  [
+
+                                       ],
+                      "cleanupDirs":  [
+                                          "BepInEx/cache/PolishFontFix"
+                                      ]
+                  },
+                  {
+                      "id":  "expanded-hud",
+                      "name":  "Rozbudowany HUD ról (ExpandedHud)",
+                      "category":  "Interfejs",
+                      "version":  "1.1.1",
+                      "description":  "Czytelna ciemna karta roli i zadań z podpowiedziami umiejętności oraz skrótami klawiszowymi (przełączanie trybu klawiszem F7).",
+                      "requiredForLobby":  false,
+                      "recommended":  false,
+                      "files":  [
+                                    {
+                                        "remotePath":  "pack/ExpandedHud.dll",
+                                        "targetPath":  "BepInEx/plugins/ExpandedHud.dll",
+                                        "sha256":  "3878f53eb929c9d0b11cfc996758fd6e32e8014e86b71371acc1345b5a38d052",
+                                        "size":  161280
+                                    }
+                                ],
+                      "cleanupFiles":  [
+
+                                       ],
+                      "cleanupDirs":  [
+
+                                      ]
+                  }
+              ]
+}
