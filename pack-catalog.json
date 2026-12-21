@@ -13,7 +13,7 @@
                   {
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role",
-                      "category":  "Wymagane do lobby",
+                      "category":  "Wymagane u każdego",
                       "version":  "1.4.2",
                       "description":  "Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
@@ -45,7 +45,7 @@
                       "name":  "Skiny i pety",
                       "category":  "Kosmetyki",
                       "version":  "1.0.0",
-                      "description":  "Własne skiny oraz pety Chmurka Friza i Mini Oskar.",
+                      "description":  "Customowe skiny oraz pety",
                       "requiredForLobby":  false,
                       "recommended":  true,
                       "files":  [
