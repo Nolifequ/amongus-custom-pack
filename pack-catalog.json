@@ -12,7 +12,7 @@
     "items":  [
                   {
                       "id":  "nolifequ-roles",
-                      "name":  "Nowe role",
+                      "name":  "Nowe role (każdy z lobby musi włączyć)",
                       "category":  "Wymagane u każdego",
                       "version":  "1.4.2",
                       "description":  "Archiwista, Manipulator, Mentor i Snajper.",
