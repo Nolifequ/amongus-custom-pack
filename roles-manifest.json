@@ -1,14 +1,15 @@
 {
-    "version":  "1.8.1",
+    "version":  "1.9.0",
     "modName":  "NolifequRoles",
     "file":  "roles/NolifequRoles.dll",
-    "sha256":  "fb377bc0d1104cf13eb1ceb60b1bfa0ee842819d13e028e313e1e963426b56a4",
-    "size":  1165824,
+    "sha256":  "b3d0098affdaca518ac952843f67f9dba338c6845a8479346f8af0180d917632",
+    "size":  1393152,
     "roles":  [
                   "Archiwista",
                   "Manipulator",
                   "Mentor",
                   "Snajper",
-                  "Akustyk"
+                  "Akustyk",
+                  "Profiler"
               ]
 }

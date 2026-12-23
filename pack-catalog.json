@@ -14,8 +14,8 @@
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role (każdy z lobby musi włączyć)",
                       "category":  "Wymagane u każdego",
-                      "version":  "1.8.1",
-                      "description":  "Akustyk, Archiwista, Manipulator, Mentor i Snajper.",
+                      "version":  "1.9.0",
+                      "description":  "Akustyk, Archiwista, Profiler, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
                       "recommended":  false,
                       "previewImage":  "previews/nowe-role.png",
@@ -31,6 +31,10 @@
                                             {
                                                 "title":  "Archiwista",
                                                 "remotePath":  "previews/role-archiwista.png"
+                                            },
+                                            {
+                                                "title":  "Profiler",
+                                                "remotePath":  "previews/role-profiler.png"
                                             },
                                             {
                                                 "title":  "Manipulator",
@@ -55,8 +59,8 @@
                                     {
                                         "remotePath":  "roles/NolifequRoles.dll",
                                         "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
-                                        "sha256":  "fb377bc0d1104cf13eb1ceb60b1bfa0ee842819d13e028e313e1e963426b56a4",
-                                        "size":  1165824,
+                                        "sha256":  "b3d0098affdaca518ac952843f67f9dba338c6845a8479346f8af0180d917632",
+                                        "size":  1393152,
                                         "dynamicManifest":  "roles-manifest.json"
                                     }
                                 ],
