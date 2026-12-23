@@ -14,7 +14,7 @@
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role (każdy z lobby musi włączyć)",
                       "category":  "Wymagane u każdego",
-                      "version":  "1.8.0",
+                      "version":  "1.8.1",
                       "description":  "Akustyk, Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
                       "recommended":  false,
@@ -55,8 +55,8 @@
                                     {
                                         "remotePath":  "roles/NolifequRoles.dll",
                                         "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
-                                        "sha256":  "204a32347ea01f43fa228b6cbacdee984189d795b0cc091a95621f34691c445f",
-                                        "size":  1163776,
+                                        "sha256":  "fb377bc0d1104cf13eb1ceb60b1bfa0ee842819d13e028e313e1e963426b56a4",
+                                        "size":  1165824,
                                         "dynamicManifest":  "roles-manifest.json"
                                     }
                                 ],
@@ -171,7 +171,7 @@
                       "id":  "expanded-hud",
                       "name":  "Rozbudowany HUD",
                       "category":  "Interfejs",
-                      "version":  "1.1.1",
+                      "version":  "1.1.2",
                       "description":  "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
                       "requiredForLobby":  false,
                       "recommended":  true,
@@ -180,8 +180,8 @@
                                     {
                                         "remotePath":  "pack/ExpandedHud.dll",
                                         "targetPath":  "BepInEx/plugins/ExpandedHud.dll",
-                                        "sha256":  "3878f53eb929c9d0b11cfc996758fd6e32e8014e86b71371acc1345b5a38d052",
-                                        "size":  161280
+                                        "sha256":  "2b16ece47144534088ca4034a099eef8e4dcc4b2fa1141a661b66592a95d4ae7",
+                                        "size":  161792
                                     }
                                 ],
                       "cleanupFiles":  [
