@@ -14,7 +14,7 @@
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role (każdy z lobby musi włączyć)",
                       "category":  "Wymagane u każdego",
-                      "version":  "1.4.2",
+                      "version":  "1.5.0",
                       "description":  "Archiwista, Manipulator, Mentor i Snajper.",
                       "requiredForLobby":  true,
                       "recommended":  false,
@@ -51,8 +51,8 @@
                                     {
                                         "remotePath":  "roles/NolifequRoles.dll",
                                         "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
-                                        "sha256":  "1dec5b1fa787d9f9c80b55155f64ebf5e05308ab17a1b7ab8e39e5c196f70b4f",
-                                        "size":  714240,
+                                        "sha256":  "a7a28bf2988e80b8cf0b0754b5958d9f6a4e7ed87e325838176050635176b298",
+                                        "size":  734208,
                                         "dynamicManifest":  "roles-manifest.json"
                                     }
                                 ],
