@@ -14,8 +14,8 @@
                       "id":  "nolifequ-roles",
                       "name":  "Nowe role (każdy z lobby musi włączyć)",
                       "category":  "Wymagane u każdego",
-                      "version":  "1.10.0",
-                      "description":  "Akustyk, Archiwista, Profiler, Manipulator, Mentor i Snajper.",
+                      "version":  "1.11.0",
+                      "description":  "Akustyk, Archiwista, Profiler, Manipulator, Mentor, Snajper i Paparazzi.",
                       "requiredForLobby":  true,
                       "recommended":  false,
                       "previewImage":  "previews/nowe-role.png",
@@ -47,6 +47,10 @@
                                             {
                                                 "title":  "Snajper",
                                                 "remotePath":  "previews/role-snajper.png"
+                                            },
+                                            {
+                                                "title":  "Paparazzi",
+                                                "remotePath":  "previews/role-paparazzi.png"
                                             }
                                         ],
                       "files":  [
@@ -59,8 +63,8 @@
                                     {
                                         "remotePath":  "roles/NolifequRoles.dll",
                                         "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
-                                        "sha256":  "4b6c8fdc2b685dc2616ec5da714d0368e7feb4c555b21afa011290f49f530392",
-                                        "size":  1402880,
+                                        "sha256":  "51067ed10a44a4a5dfe910e18b1bb9c7b5358bf5f22d3b7bd5673df4ab91c256",
+                                        "size":  1631232,
                                         "dynamicManifest":  "roles-manifest.json"
                                     }
                                 ],
