@@ -1,9 +1,9 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "modName": "NolifequRoles",
   "file": "roles/NolifequRoles.dll",
-  "sha256": "9ca1dd516b202d790d7427f3fa56dbdd24c61aa6a5658ed9be2ea0cc562e1b5d",
-  "size": 2570240,
+  "sha256": "957952a57d31121d78db99d110ba15b136a50b3e21a1f23ab6febc640f15ca5f",
+  "size": 2845696,
   "roles": [
     "Archiwista",
     "Manipulator",
@@ -14,6 +14,7 @@
     "Paparazzi",
     "Przywoływacz",
     "Mag",
-    "Myśliwy"
+    "Myśliwy",
+    "Święty Mikołaj"
   ]
 }
