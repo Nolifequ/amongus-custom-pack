@@ -1,9 +1,9 @@
 {
-    "version":  "1.12.0",
+    "version":  "1.13.0",
     "modName":  "NolifequRoles",
     "file":  "roles/NolifequRoles.dll",
-    "sha256":  "2d638d7b9ce6132a1b78df197f3629fffde355d51e193a00670bfe2d9b635e92",
-    "size":  1945088,
+    "sha256":  "18013c095ed4ef8cb01a01712fb8fd377021ad187dcf6a9c6671258a1ea9bd17",
+    "size":  2269696,
     "roles":  [
                   "Archiwista",
                   "Manipulator",
@@ -12,6 +12,7 @@
                   "Akustyk",
                   "Profiler",
                   "Paparazzi",
-                  "Przywoływacz"
+                  "Przywoływacz",
+                  "Mag"
               ]
 }
