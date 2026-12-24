@@ -14,8 +14,8 @@
       "id": "nolifequ-roles",
       "name": "Nowe role (każdy z lobby musi włączyć)",
       "category": "Wymagane u każdego",
-      "version": "1.15.0",
-      "description": "Akustyk, Archiwista, Profiler, Myśliwy, Święty Mikołaj, Paparazzi, Manipulator, Mentor, Snajper, Przywoływacz i Mag.",
+      "version": "1.16.0",
+      "description": "Akustyk, Archiwista, Profiler, Myśliwy, Święty Mikołaj, Grinch, Paparazzi, Manipulator, Mentor, Snajper, Przywoływacz i Mag.",
       "requiredForLobby": true,
       "recommended": false,
       "previewImage": "previews/nowe-role.png",
@@ -67,6 +67,10 @@
         {
           "title": "Święty Mikołaj",
           "remotePath": "previews/role-mikolaj.png"
+        },
+        {
+          "title": "Grinch",
+          "remotePath": "previews/role-grinch.png"
         }
       ],
       "files": [
@@ -79,8 +83,8 @@
         {
           "remotePath": "roles/NolifequRoles.dll",
           "targetPath": "BepInEx/plugins/NolifequRoles.dll",
-          "sha256": "957952a57d31121d78db99d110ba15b136a50b3e21a1f23ab6febc640f15ca5f",
-          "size": 2845696,
+          "sha256": "be6cb13cecbe279fbe39e2282ac0eb1aac9cd96ad65897267635cc2bbfdb44f0",
+          "size": 3044352,
           "dynamicManifest": "roles-manifest.json"
         }
       ],
