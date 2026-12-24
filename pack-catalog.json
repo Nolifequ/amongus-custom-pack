@@ -98,7 +98,7 @@
       "name": "Skiny i pety",
       "category": "Kosmetyki",
       "version": "1.0.0",
-      "description": "Customowe skiny oraz pety",
+      "description": "18 skinów (Święty Mikołaj, Grinch) i 2 pety.",
       "requiredForLobby": false,
       "recommended": true,
       "previewImage": "previews/skiny-i-pety.png",
@@ -110,6 +110,10 @@
         {
           "title": "Wszystkie skiny i pety",
           "remotePath": "previews/skiny-katalog.png"
+        },
+        {
+          "title": "Święty Mikołaj & Grinch",
+          "remotePath": "previews/skiny-swiateczne.png"
         }
       ],
       "files": [
