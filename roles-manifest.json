@@ -1,18 +1,19 @@
 {
-    "version":  "1.13.1",
-    "modName":  "NolifequRoles",
-    "file":  "roles/NolifequRoles.dll",
-    "sha256":  "aa83d2b9d0173b14827024baca8a14bdbd42595a4a326dfe1129bdd041137a40",
-    "size":  2276864,
-    "roles":  [
-                  "Archiwista",
-                  "Manipulator",
-                  "Mentor",
-                  "Snajper",
-                  "Akustyk",
-                  "Profiler",
-                  "Paparazzi",
-                  "Przywoływacz",
-                  "Mag"
-              ]
+  "version": "1.14.0",
+  "modName": "NolifequRoles",
+  "file": "roles/NolifequRoles.dll",
+  "sha256": "9ca1dd516b202d790d7427f3fa56dbdd24c61aa6a5658ed9be2ea0cc562e1b5d",
+  "size": 2570240,
+  "roles": [
+    "Archiwista",
+    "Manipulator",
+    "Mentor",
+    "Snajper",
+    "Akustyk",
+    "Profiler",
+    "Paparazzi",
+    "Przywoływacz",
+    "Mag",
+    "Myśliwy"
+  ]
 }

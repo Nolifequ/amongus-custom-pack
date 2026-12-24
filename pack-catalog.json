@@ -1,211 +1,201 @@
 {
-    "catalogVersion":  1,
-    "packName":  "Nolifequ Among Us Pack",
-    "managerVersion":  "1.4.0",
-    "managerDownloadUrl":  "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
-    "autoUpdater":  {
-                        "remotePath":  "pack/NolifequRolesUpdater.dll",
-                        "targetPath":  "BepInEx/patchers/NolifequRolesUpdater.dll",
-                        "sha256":  "e52b5d92fb1c76983736faa79f66bd1503ad17af704b2be992f9d51e52586ca6",
-                        "size":  42496
-                    },
-    "items":  [
-                  {
-                      "id":  "nolifequ-roles",
-                      "name":  "Nowe role (każdy z lobby musi włączyć)",
-                      "category":  "Wymagane u każdego",
-                      "version":  "1.13.1",
-                      "description":  "Akustyk, Archiwista, Profiler, Paparazzi, Manipulator, Mentor, Snajper, Przywoływacz i Mag.",
-                      "requiredForLobby":  true,
-                      "recommended":  false,
-                      "previewImage":  "previews/nowe-role.png",
-                      "previewImages":  [
-                                            {
-                                                "title":  "Przegląd",
-                                                "remotePath":  "previews/nowe-role.png"
-                                            },
-                                            {
-                                                "title":  "Akustyk",
-                                                "remotePath":  "previews/role-akustyk.png"
-                                            },
-                                            {
-                                                "title":  "Archiwista",
-                                                "remotePath":  "previews/role-archiwista.png"
-                                            },
-                                            {
-                                                "title":  "Profiler",
-                                                "remotePath":  "previews/role-profiler.png"
-                                            },
-                                            {
-                                                "title":  "Manipulator",
-                                                "remotePath":  "previews/role-manipulator.png"
-                                            },
-                                            {
-                                                "title":  "Mentor",
-                                                "remotePath":  "previews/role-mentor.png"
-                                            },
-                                            {
-                                                "title":  "Snajper",
-                                                "remotePath":  "previews/role-snajper.png"
-                                            },
-                                            {
-                                                "title":  "Paparazzi",
-                                                "remotePath":  "previews/role-paparazzi.png"
-                                            },
-                                            {
-                                                "title":  "Przywoływacz",
-                                                "remotePath":  "previews/role-przywolywacz.png"
-                                            },
-                                            {
-                                                "title":  "Mag",
-                                                "remotePath":  "previews/role-mag.png"
-                                            }
-                                        ],
-                      "files":  [
-                                    {
-                                        "remotePath":  "pack/NolifequRolesUpdater.dll",
-                                        "targetPath":  "BepInEx/patchers/NolifequRolesUpdater.dll",
-                                        "sha256":  "e52b5d92fb1c76983736faa79f66bd1503ad17af704b2be992f9d51e52586ca6",
-                                        "size":  42496
-                                    },
-                                    {
-                                        "remotePath":  "roles/NolifequRoles.dll",
-                                        "targetPath":  "BepInEx/plugins/NolifequRoles.dll",
-                                        "sha256":  "aa83d2b9d0173b14827024baca8a14bdbd42595a4a326dfe1129bdd041137a40",
-                                        "size":  2276864,
-                                        "dynamicManifest":  "roles-manifest.json"
-                                    }
-                                ],
-                      "cleanupFiles":  [
-                                           "BepInEx/plugins/NolifequRoles.dll.tmp"
-                                       ],
-                      "cleanupDirs":  [
-
-                                      ]
-                  },
-                  {
-                      "id":  "custom-skins",
-                      "name":  "Skiny i pety",
-                      "category":  "Kosmetyki",
-                      "version":  "1.0.0",
-                      "description":  "Customowe skiny oraz pety",
-                      "requiredForLobby":  false,
-                      "recommended":  true,
-                      "previewImage":  "previews/skiny-i-pety.png",
-                      "previewImages":  [
-                                            {
-                                                "title":  "Przegląd",
-                                                "remotePath":  "previews/skiny-i-pety.png"
-                                            },
-                                            {
-                                                "title":  "Wszystkie skiny i pety",
-                                                "remotePath":  "previews/skiny-katalog.png"
-                                            }
-                                        ],
-                      "files":  [
-                                    {
-                                        "remotePath":  "pack/CustomPackSync.dll",
-                                        "targetPath":  "BepInEx/plugins/CustomPackSync.dll",
-                                        "sha256":  "c07300fcbb961ed1a1475ae4a364837e44cd5d8848246579175168bb34476f4c",
-                                        "size":  70656
-                                    }
-                                ],
-                      "cleanupFiles":  [
-
-                                       ],
-                      "cleanupDirs":  [
-                                          "CustomPackCache"
-                                      ]
-                  },
-                  {
-                      "id":  "polish-translation",
-                      "name":  "Polskie tłumaczenie",
-                      "category":  "Język polski",
-                      "version":  "1.1.0",
-                      "description":  "Pełne spolszczenie ról, opcji i komunikatów gry.",
-                      "requiredForLobby":  false,
-                      "recommended":  true,
-                      "previewImage":  "previews/polskie-tlumaczenie.png",
-                      "files":  [
-                                    {
-                                        "remotePath":  "pack/LocalizeUs.dll",
-                                        "targetPath":  "BepInEx/plugins/LocalizeUs.dll",
-                                        "sha256":  "f8ed7258a7a49512381d586fddecd9faab4fbcf425cf5cb1e6624456243e5e0d",
-                                        "size":  4560896
-                                    },
-                                    {
-                                        "remotePath":  "pack/translation/pl_PL.xml",
-                                        "targetPath":  "BepInEx/plugins/pl_PL.xml",
-                                        "sha256":  "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
-                                        "size":  367851
-                                    },
-                                    {
-                                        "remotePath":  "pack/translation/pl_PL.xml",
-                                        "targetPath":  "BepInEx/plugins/en_US.xml",
-                                        "sha256":  "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
-                                        "size":  367851
-                                    },
-                                    {
-                                        "remotePath":  "pack/translation/LU_pl_PL.xml",
-                                        "targetPath":  "BepInEx/CustomLocales/LocalizeUs/LU_pl_PL.xml",
-                                        "sha256":  "20d3b350914246227c5ba5ddbc7afe9676b0bd0fc27b7e094158b352c64a7e9c",
-                                        "size":  8356
-                                    }
-                                ],
-                      "cleanupFiles":  [
-
-                                       ],
-                      "cleanupDirs":  [
-
-                                      ]
-                  },
-                  {
-                      "id":  "polish-font-fix",
-                      "name":  "Polskie znaki",
-                      "category":  "Język polski",
-                      "version":  "1.1.0",
-                      "description":  "Poprawne wyświetlanie liter ą, ć, ę, ł, ń, ó, ś, ź, ż w grze.",
-                      "requiredForLobby":  false,
-                      "recommended":  true,
-                      "previewImage":  "previews/polskie-znaki.png",
-                      "files":  [
-                                    {
-                                        "remotePath":  "pack/PolishFontFix.dll",
-                                        "targetPath":  "BepInEx/plugins/PolishFontFix.dll",
-                                        "sha256":  "d811fbf2f2d3f59c9bf415521cf866df514ab8b70f168bb8788111e28b9abb53",
-                                        "size":  1452544
-                                    }
-                                ],
-                      "cleanupFiles":  [
-
-                                       ],
-                      "cleanupDirs":  [
-                                          "BepInEx/cache/PolishFontFix"
-                                      ]
-                  },
-                  {
-                      "id":  "expanded-hud",
-                      "name":  "Rozbudowany HUD",
-                      "category":  "Interfejs",
-                      "version":  "1.1.2",
-                      "description":  "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
-                      "requiredForLobby":  false,
-                      "recommended":  true,
-                      "previewImage":  "previews/rozbudowany-hud.png",
-                      "files":  [
-                                    {
-                                        "remotePath":  "pack/ExpandedHud.dll",
-                                        "targetPath":  "BepInEx/plugins/ExpandedHud.dll",
-                                        "sha256":  "2b16ece47144534088ca4034a099eef8e4dcc4b2fa1141a661b66592a95d4ae7",
-                                        "size":  161792
-                                    }
-                                ],
-                      "cleanupFiles":  [
-
-                                       ],
-                      "cleanupDirs":  [
-
-                                      ]
-                  }
-              ]
+  "catalogVersion": 1,
+  "packName": "Nolifequ Among Us Pack",
+  "managerVersion": "1.4.0",
+  "managerDownloadUrl": "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
+  "autoUpdater": {
+    "remotePath": "pack/NolifequRolesUpdater.dll",
+    "targetPath": "BepInEx/patchers/NolifequRolesUpdater.dll",
+    "sha256": "e52b5d92fb1c76983736faa79f66bd1503ad17af704b2be992f9d51e52586ca6",
+    "size": 42496
+  },
+  "items": [
+    {
+      "id": "nolifequ-roles",
+      "name": "Nowe role (każdy z lobby musi włączyć)",
+      "category": "Wymagane u każdego",
+      "version": "1.14.0",
+      "description": "Akustyk, Archiwista, Profiler, Myśliwy, Paparazzi, Manipulator, Mentor, Snajper, Przywoływacz i Mag.",
+      "requiredForLobby": true,
+      "recommended": false,
+      "previewImage": "previews/nowe-role.png",
+      "previewImages": [
+        {
+          "title": "Przegląd",
+          "remotePath": "previews/nowe-role.png"
+        },
+        {
+          "title": "Akustyk",
+          "remotePath": "previews/role-akustyk.png"
+        },
+        {
+          "title": "Archiwista",
+          "remotePath": "previews/role-archiwista.png"
+        },
+        {
+          "title": "Profiler",
+          "remotePath": "previews/role-profiler.png"
+        },
+        {
+          "title": "Manipulator",
+          "remotePath": "previews/role-manipulator.png"
+        },
+        {
+          "title": "Mentor",
+          "remotePath": "previews/role-mentor.png"
+        },
+        {
+          "title": "Snajper",
+          "remotePath": "previews/role-snajper.png"
+        },
+        {
+          "title": "Paparazzi",
+          "remotePath": "previews/role-paparazzi.png"
+        },
+        {
+          "title": "Przywoływacz",
+          "remotePath": "previews/role-przywolywacz.png"
+        },
+        {
+          "title": "Mag",
+          "remotePath": "previews/role-mag.png"
+        },
+        {
+          "title": "Myśliwy",
+          "remotePath": "previews/role-mysliwy.png"
+        }
+      ],
+      "files": [
+        {
+          "remotePath": "pack/NolifequRolesUpdater.dll",
+          "targetPath": "BepInEx/patchers/NolifequRolesUpdater.dll",
+          "sha256": "e52b5d92fb1c76983736faa79f66bd1503ad17af704b2be992f9d51e52586ca6",
+          "size": 42496
+        },
+        {
+          "remotePath": "roles/NolifequRoles.dll",
+          "targetPath": "BepInEx/plugins/NolifequRoles.dll",
+          "sha256": "9ca1dd516b202d790d7427f3fa56dbdd24c61aa6a5658ed9be2ea0cc562e1b5d",
+          "size": 2570240,
+          "dynamicManifest": "roles-manifest.json"
+        }
+      ],
+      "cleanupFiles": [
+        "BepInEx/plugins/NolifequRoles.dll.tmp"
+      ],
+      "cleanupDirs": []
+    },
+    {
+      "id": "custom-skins",
+      "name": "Skiny i pety",
+      "category": "Kosmetyki",
+      "version": "1.0.0",
+      "description": "Customowe skiny oraz pety",
+      "requiredForLobby": false,
+      "recommended": true,
+      "previewImage": "previews/skiny-i-pety.png",
+      "previewImages": [
+        {
+          "title": "Przegląd",
+          "remotePath": "previews/skiny-i-pety.png"
+        },
+        {
+          "title": "Wszystkie skiny i pety",
+          "remotePath": "previews/skiny-katalog.png"
+        }
+      ],
+      "files": [
+        {
+          "remotePath": "pack/CustomPackSync.dll",
+          "targetPath": "BepInEx/plugins/CustomPackSync.dll",
+          "sha256": "c07300fcbb961ed1a1475ae4a364837e44cd5d8848246579175168bb34476f4c",
+          "size": 70656
+        }
+      ],
+      "cleanupFiles": [],
+      "cleanupDirs": [
+        "CustomPackCache"
+      ]
+    },
+    {
+      "id": "polish-translation",
+      "name": "Polskie tłumaczenie",
+      "category": "Język polski",
+      "version": "1.1.0",
+      "description": "Pełne spolszczenie ról, opcji i komunikatów gry.",
+      "requiredForLobby": false,
+      "recommended": true,
+      "previewImage": "previews/polskie-tlumaczenie.png",
+      "files": [
+        {
+          "remotePath": "pack/LocalizeUs.dll",
+          "targetPath": "BepInEx/plugins/LocalizeUs.dll",
+          "sha256": "f8ed7258a7a49512381d586fddecd9faab4fbcf425cf5cb1e6624456243e5e0d",
+          "size": 4560896
+        },
+        {
+          "remotePath": "pack/translation/pl_PL.xml",
+          "targetPath": "BepInEx/plugins/pl_PL.xml",
+          "sha256": "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
+          "size": 367851
+        },
+        {
+          "remotePath": "pack/translation/pl_PL.xml",
+          "targetPath": "BepInEx/plugins/en_US.xml",
+          "sha256": "25d7e835ca3a70e243765d6b75eb126c0973dfe60991ce0643f9348763d24c8f",
+          "size": 367851
+        },
+        {
+          "remotePath": "pack/translation/LU_pl_PL.xml",
+          "targetPath": "BepInEx/CustomLocales/LocalizeUs/LU_pl_PL.xml",
+          "sha256": "20d3b350914246227c5ba5ddbc7afe9676b0bd0fc27b7e094158b352c64a7e9c",
+          "size": 8356
+        }
+      ],
+      "cleanupFiles": [],
+      "cleanupDirs": []
+    },
+    {
+      "id": "polish-font-fix",
+      "name": "Polskie znaki",
+      "category": "Język polski",
+      "version": "1.1.0",
+      "description": "Poprawne wyświetlanie liter ą, ć, ę, ł, ń, ó, ś, ź, ż w grze.",
+      "requiredForLobby": false,
+      "recommended": true,
+      "previewImage": "previews/polskie-znaki.png",
+      "files": [
+        {
+          "remotePath": "pack/PolishFontFix.dll",
+          "targetPath": "BepInEx/plugins/PolishFontFix.dll",
+          "sha256": "d811fbf2f2d3f59c9bf415521cf866df514ab8b70f168bb8788111e28b9abb53",
+          "size": 1452544
+        }
+      ],
+      "cleanupFiles": [],
+      "cleanupDirs": [
+        "BepInEx/cache/PolishFontFix"
+      ]
+    },
+    {
+      "id": "expanded-hud",
+      "name": "Rozbudowany HUD",
+      "category": "Interfejs",
+      "version": "1.1.2",
+      "description": "Karta roli z podpowiedziami umiejętności (przełączanie pod F7).",
+      "requiredForLobby": false,
+      "recommended": true,
+      "previewImage": "previews/rozbudowany-hud.png",
+      "files": [
+        {
+          "remotePath": "pack/ExpandedHud.dll",
+          "targetPath": "BepInEx/plugins/ExpandedHud.dll",
+          "sha256": "2b16ece47144534088ca4034a099eef8e4dcc4b2fa1141a661b66592a95d4ae7",
+          "size": 161792
+        }
+      ],
+      "cleanupFiles": [],
+      "cleanupDirs": []
+    }
+  ]
 }
