@@ -1,8 +1,59 @@
 {
   "catalogVersion": 1,
   "packName": "Nolifequ Among Us Pack",
-  "managerVersion": "1.4.0",
+  "managerVersion": "1.5.0",
   "managerDownloadUrl": "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
+  "managerRemotePath": "manager/NolifequPackManager.exe",
+  "managerSha256": "2fc50e5512e26e5791710714d02f27492e162261f73bceca8ee0c4b4d591195a",
+  "managerSize": 387072,
+  "basePack": {
+    "id": "tou-mira",
+    "name": "Town of Us Mira",
+    "version": "1.7.9-beta2",
+    "description": "Wymagana baza modów (BepInEx 6, MiraAPI, Reactor, Town of Us Mira) dla Steam / Epic / MS Store.",
+    "downloadUrl": "https://github.com/AU-Avengers/TOU-Mira/releases/download/1.7.9-beta2/TouMira.v1.7.9-beta2-x64-Steam-Epic-MsStore.zip",
+    "sha256": "1411c2e08d899808fb138758de0ced6bfb0441bab7ba02bfdba2bf640e21fc72",
+    "size": 84696558,
+    "stripTopFolder": "TouMira-x64-Steam-Epic-MsStore",
+    "preserveExistingPrefixes": [
+      "BepInEx/config/"
+    ],
+    "requiredFiles": [
+      "doorstop_config.ini",
+      "BepInEx/core/BepInEx.Unity.IL2CPP.dll",
+      "dotnet/coreclr.dll"
+    ],
+    "verifyFiles": [
+      {
+        "targetPath": "winhttp.dll",
+        "sha256": "d3b62f4c9c3e2196ef82603c52d6b98c043a0d6c125c081fd33d7ca3798b41b8"
+      },
+      {
+        "targetPath": "BepInEx/plugins/TownOfUsMira.dll",
+        "sha256": "a26b74bc3d64dcbc8355e79bed4d90b39b106496fc0eba10d5e2460b44cd3708"
+      },
+      {
+        "targetPath": "BepInEx/plugins/MiraAPI.dll",
+        "sha256": "ab53044f0ba0262b82563133e315a243f9c5d35e00be42deceae9e7eec166ba1"
+      },
+      {
+        "targetPath": "BepInEx/plugins/Reactor.dll",
+        "sha256": "403f6c506e7ad0872b3b6833731066272553f20eb037d7db8962a406a5271e5e"
+      },
+      {
+        "targetPath": "BepInEx/plugins/CorsacCosmetics.dll",
+        "sha256": "5297ce7c064ebb5703f7eef555e0b8b2fc0f6e98fc3287d66fdee733d6102f7d"
+      },
+      {
+        "targetPath": "BepInEx/plugins/AchievementsAPI.dll",
+        "sha256": "ac6ad3fa5613db68422eabe1ab0976ca434daff9c5f34ad7d50638c3338fc785"
+      },
+      {
+        "targetPath": "BepInEx/plugins/Mini.RegionInstall.dll",
+        "sha256": "9015448b849cbe5edf71a62d77b32e16786e4515919751c2078062046f7de98b"
+      }
+    ]
+  },
   "autoUpdater": {
     "remotePath": "pack/NolifequRolesUpdater.dll",
     "targetPath": "BepInEx/patchers/NolifequRolesUpdater.dll",
