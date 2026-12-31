@@ -1,11 +1,11 @@
 {
   "catalogVersion": 1,
   "packName": "Nolifequ Among Us Pack",
-  "managerVersion": "1.6.0",
+  "managerVersion": "1.7.0",
   "managerDownloadUrl": "https://github.com/Nolifequ/amongus-custom-pack/raw/main/manager/NolifequPackManager.exe",
   "managerRemotePath": "manager/NolifequPackManager.exe",
-  "managerSha256": "6044b5db53b8344db379b3f9453c7d02a417bf4b2db5cce98b2da07af93b913f",
-  "managerSize": 425472,
+  "managerSha256": "d3f3dea4834a81a0d3b4ec3f68249aad1d13eafd5c949e4da1be116c6ddb7fd3",
+  "managerSize": 433664,
   "basePack": {
     "id": "tou-mira",
     "name": "Town of Us Mira",
