@@ -66,7 +66,7 @@
       "id": "nolifequ-roles",
       "name": "Nowe role (każdy z lobby musi włączyć)",
       "category": "Wymagane u każdego",
-      "version": "1.17.0",
+      "version": "1.17.1",
       "description": "12 autorskich ról z animowanymi wejściami na starcie meczu: Akustyk, Archiwista, Profiler, Myśliwy, Święty Mikołaj, Grinch, Paparazzi, Manipulator, Mentor, Snajper, Przywoływacz i Mag.",
       "requiredForLobby": true,
       "recommended": false,
@@ -135,8 +135,8 @@
         {
           "remotePath": "roles/NolifequRoles.dll",
           "targetPath": "BepInEx/plugins/NolifequRoles.dll",
-          "sha256": "6382d2c9fc3393b8688872c70662790e8c2f005e628c62b72279c36bcce2983c",
-          "size": 3074560,
+          "sha256": "b20542633239979664e2fdda085db91cdef61a02a3da93aba2162f7b6d5d1e05",
+          "size": 3077632,
           "dynamicManifest": "roles-manifest.json"
         }
       ],
