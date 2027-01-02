@@ -149,8 +149,8 @@
       "id": "custom-skins",
       "name": "Skiny i pety",
       "category": "Kosmetyki",
-      "version": "1.2.1",
-      "description": "33 skinów i 2 animowane pety. Strój 67 ma animacje postoju, biegu i wspinania.",
+      "version": "1.3.0",
+      "description": "33 skinów i 2 animowane pety. 67 i Tung Tung Tung Sahur mają animacje postoju, biegu i wspinania.",
       "requiredForLobby": false,
       "recommended": true,
       "previewImage": "previews/skiny-i-pety.png",
@@ -172,8 +172,8 @@
         {
           "remotePath": "pack/CustomPackSync.dll",
           "targetPath": "BepInEx/plugins/CustomPackSync.dll",
-          "sha256": "4be13291a8ca4053b65922f143b1a2e118f766cc842250fc66344087379afbf8",
-          "size": 4154368
+          "sha256": "a37655c5b4d186d782503c1dc68a8134eefcd5c33a00be1a5a797c6ea230ddc5",
+          "size": 8232960
         }
       ],
       "cleanupFiles": [],
