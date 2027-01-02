@@ -265,8 +265,8 @@
       "id": "emote-wheel",
       "name": "Kółko emotek",
       "category": "Interfejs",
-      "version": "1.0.0",
-      "description": "Kółko 8 emotek otwierane pod G lub przyciskiem HUD w prawym górnym rogu. Wybór myszą lub klawiszami 1–8, działa na mapie i spotkaniach, dźwięk pop i 5 s cooldown.",
+      "version": "1.0.1",
+      "description": "Kółko 8 emotek otwierane pod G lub kwadratowym przyciskiem HUD w prawym górnym rogu (styl Among Us). Wybór myszą lub klawiszami 1–8, działa na mapie i spotkaniach, dźwięk pop i 5 s cooldown.",
       "requiredForLobby": false,
       "recommended": true,
       "previewImage": "previews/kolko-emotek.png",
@@ -284,8 +284,8 @@
         {
           "remotePath": "pack/EmoteWheel.dll",
           "targetPath": "BepInEx/plugins/EmoteWheel.dll",
-          "sha256": "c7287cb4bc2bf06461195143e141c6391494132e5ba2825077fb4e76362f97c0",
-          "size": 156160
+          "sha256": "c9944639783bfeefff5399bd94fa748e9409440261c998cca2aaaf5e39f12350",
+          "size": 158208
         }
       ],
       "cleanupFiles": [],
