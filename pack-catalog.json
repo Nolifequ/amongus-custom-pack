@@ -149,7 +149,7 @@
       "id": "custom-skins",
       "name": "Skiny i pety",
       "category": "Kosmetyki",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "33 skinów i 2 animowane pety. Strój 67 ma animacje postoju, biegu i wspinania.",
       "requiredForLobby": false,
       "recommended": true,
@@ -172,8 +172,8 @@
         {
           "remotePath": "pack/CustomPackSync.dll",
           "targetPath": "BepInEx/plugins/CustomPackSync.dll",
-          "sha256": "b7aa8bb68d778f98066ba5b621102bbee4a6196af8406849d034dc4ab214a5ef",
-          "size": 4153344
+          "sha256": "4be13291a8ca4053b65922f143b1a2e118f766cc842250fc66344087379afbf8",
+          "size": 4154368
         }
       ],
       "cleanupFiles": [],
